@@ -1,4 +1,4 @@
-# insaf0902 Boot Animations
+# Boot animation Zircon
 
 Three boot animations for DeadZone GamingPlus, as KernelSU Next modules.
 
