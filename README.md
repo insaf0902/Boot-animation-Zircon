@@ -18,12 +18,12 @@ Three boot animations for DeadZone GamingPlus, as KernelSU Next modules.
 </tr>
 <tr>
 <td align="center" valign="top">Three little monsters pop up, jump and sneeze. With funny sounds.</td>
-<td align="center" valign="top">The phone comes back to life: a flatline gets a heartbeat, then it opens up, powers on part by part and slams back together. With heartbeat and power-up sounds. <b>Tested on a real phone.</b></td>
+<td align="center" valign="top">The phone comes back to life: a flatline gets a heartbeat, then it opens up, powers on part by part and slams back together. With heartbeat and power-up sounds.</td>
 <td align="center" valign="top">A ninja spider swings in and covers the screen in webs. Silent.</td>
 </tr>
 </table>
 
-Three Monster and Ninja Spider passed simulated tests but haven't been tried on a real phone yet.
+All three have been tested on a real Redmi Note 13 Pro+ 5G.
 
 ## Install
 
