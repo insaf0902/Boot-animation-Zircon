@@ -54,14 +54,14 @@ Disable or remove the module and reboot. The original animation and sound come b
 
 <p align="center"><img src="screenshots/k20-pro-rr.jpg" width="280" alt="Redmi K20 Pro with its pop-up camera raised, a red heartbeat line behind it and the Resurrected Remix logo on its screen"></p>
 
-A flatline gets a heartbeat, then a flame-red K20 Pro powers up part by part, its pop-up camera slides up and the Resurrected Remix logo lights up. With heartbeat and power-up sounds. Tested on a real Redmi K20 Pro.
+A flatline gets a heartbeat, then a flame-red K20 Pro powers up part by part, its pop-up camera slides up and the Resurrected Remix logo lights up. Silent on this ROM. Tested on a real Redmi K20 Pro.
 
 1. Download `K20-Pro-RR-bootanimation.zip` from the [K20 Pro release](../../releases/tag/k20-pro-v1.0). Don't unzip it.
 2. Open the ROM's boot animation screen in Settings, tap the box for your own file and pick the zip. If you already added a file there, press and hold the box to replace it.
 3. Reboot.
 
 - No root is needed and no system files change. To go back, pick another animation on the same screen.
-- The sound may play even on silent. To turn it off, run `su -c setprop persist.sys.bootanim.play_sound 0` in Termux (this needs root).
+- The zip includes a startup sound, but this ROM skips it in a normal startup, because the animation starts before Android's audio service is running.
 
 ## Build
 
