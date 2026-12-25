@@ -1,0 +1,4 @@
+*.zip
+__pycache__/
+RELEASE_NOTES.md
+logo.png
